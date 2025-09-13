@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VivaDecor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white px-6 py-4">
+      <nav class="max-w-7xl mx-auto flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="imgs/Logo (1).png"
+            alt="VivaDecor Logo"
+            class="h-10 w-auto"
+          />
+        </div>
+
+        <!-- Navigation Links - Hidden on small screens -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            href="#hero"
+            class="text-black hover:text-gray-600 transition-colors"
+            >Home</a
+          >
+          <a
+            href="#services"
+            class="text-black hover:text-gray-600 transition-colors"
+            >Services</a
+          >
+          <a
+            href="#contact"
+            class="text-black hover:text-gray-600 transition-colors"
+            >Contact</a
+          >
+          <a href="#" class="text-black hover:text-gray-600 transition-colors"
+            >Support</a
+          >
+        </div>
+
+        <!-- Sign Up Button - Hidden on small screens -->
+        <button
+          class="hidden md:block bg-gray-800 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition-colors"
+        >
+          Sign Up
+        </button>
+
+        <!-- Hamburger Menu for Small Screens -->
+        <div id="open-menu-btn" class="md:hidden">
+          <button class="text-gray-800 text-2xl focus:outline-none">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Side Navbar for Small Screens -->
+    <div
+      id="side-menu"
+      class="fixed inset-y-0 right-0 w-64 bg-white text-black z-50 transform translate-x-full md:hidden"
+    >
+      <div class="p-6 flex justify-end">
+        <button
+          id="close-menu-btn"
+          class="text-gray-800 text-2xl focus:outline-none"
+        >
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <nav class="flex flex-col items-center space-y-6 text-lg">
+        <a
+          href="#hero"
+          class="text-gray-800 hover:text-gray-600 transition-colors w-full text-center"
+          >Home</a
+        >
+        <a
+          href="#services"
+          class="text-gray-800 hover:text-gray-600 transition-colors w-full text-center"
+          >Services</a
+        >
+        <a
+          href="#contact"
+          class="text-gray-800 hover:text-gray-600 transition-colors w-full text-center"
+          >Contact</a
+        >
+        <a
+          href="#"
+          class="text-gray-800 hover:text-gray-600 transition-colors w-full text-center"
+          >Support</a
+        >
+      </nav>
+      <div class="p-6 mt-6 w-full text-center">
+        <button
+          class="w-full bg-gray-800 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition-colors"
+        >
+          Sign Up
+        </button>
+      </div>
+    </div>
+    <!-- Hero Section -->
+    <section class="container mx-auto p-4 md:p-8 lg:p-12" id="hero">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <!-- Left Content Column -->
+        <div class="order-2 lg:order-1 space-y-6 md:space-y-12">
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+            Interior Design
+          </h1>
+          <p class="text-base md:text-lg text-gray-600 max-w-xl">
+            Step into a world where the art of Interior Design is meticulously
+            crafted to bring together timeless elegance and cutting-edge modern
+            Innovation, Allowing you to transform your living spaces into the
+            epitome of luxury and sophistication
+          </p>
+          <a
+            href="#"
+            class="inline-block px-8 py-3 rounded-lg bg-gray-800 text-white font-medium hover:bg-gray-700 transition-colors duration-300"
+          >
+            Start Project
+          </a>
+
+          <!-- Statistics Section -->
+          <div class="grid grid-cols-3 gap-8 mt-20">
+            <div class="text-left">
+              <div class="text-5xl text-gray-500 mb-2">400+</div>
+              <div class="text-gray-500 font-medium">Project Complete</div>
+            </div>
+            <div class="text-left">
+              <div class="text-5xl text-gray-500 mb-2">600+</div>
+              <div class="text-gray-500 font-medium">Satisfied Clients</div>
+            </div>
+            <div class="text-left">
+              <div class="text-5xl text-gray-500 mb-2">100+</div>
+              <div class="text-gray-500 font-medium">Unique Styles</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Image Column -->
+        <div
+          class="order-1 lg:order-2 flex flex-col items-center lg:items-end gap-4"
+        >
+          <!-- Top image -->
+          <div class="relative w-full max-w-xs md:max-w-sm lg:max-w-md">
+            <div
+              class="rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300"
+            >
+              <img
+                src="imgs/Decor-1.jpg"
+                alt="Interior design with a hanging lamp and a small table"
+                class="w-full h-auto object-cover"
+              />
+            </div>
+            <!-- Empty frame element -->
+            <div
+              class="hidden md:block absolute bottom-[-125px] left-[-125px] w-48 h-48 -mb-16 -ml-16 border-4 border-gray-900 rounded-lg z-0"
+            ></div>
+          </div>
+
+          <!-- Bottom image with frame -->
+          <!-- This div is hidden on small screens using the 'hidden' class and shown on large screens with 'lg:block' -->
+          <div
+            class="hidden lg:block relative lg:mr-24 w-full max-w-md lg:max-w-lg"
+          >
+            <div
+              class="rounded-lg overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-300"
+            >
+              <img
+                src="imgs/Decor-2.jpg"
+                alt="A comfortable sofa with a large plant"
+                class="w-full h-auto object-cover"
+              />
+            </div>
+            <!-- Black box and arrow -->
+            <div
+              class="absolute bottom-4 right-4 md:bottom-[-3px] md:right-[-3px] w-16 h-16 md:w-[100px] md:h-[100px] bg-gray-900 rounded-lg flex items-center justify-center"
+            >
+              <svg
+                class="w-8 h-8 md:w-10 md:h-10 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 14l-7 7m0 0l-7-7m7 7V3"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section class="max-w-7xl mx-auto px-6 py-24" id="services">
+      <!-- Section Title -->
+      <div class="mb-16">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-0.5 bg-gray-400 mr-4"></div>
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-800">
+            Our Services
+          </h2>
+        </div>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid md:grid-cols-3 gap-12">
+        <!-- Lighting Design -->
+        <div class="flex items-start space-x-4">
+          <!-- Icon -->
+          <div class="w-16 h-16 flex-shrink-0">
+            <img
+              src="imgs/icon-1.png"
+              alt="Lighting Design Icon"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <!-- Text Content -->
+          <div class="flex-1">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">
+              Lighting Design
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              Achieve the perfect balance of ambient, task, and accent lighting
+              for a functional atmosphere
+            </p>
+          </div>
+        </div>
+
+        <!-- Interior Design -->
+        <div class="flex items-start space-x-4">
+          <!-- Icon -->
+          <div class="w-16 h-16 flex-shrink-0">
+            <img
+              src="imgs/icon-2.png"
+              alt="Interior Design Icon"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <!-- Text Content -->
+          <div class="flex-1">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">
+              Interior Design
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              From concept to completion, we oversee every detail to bring your
+              vision to life efficiently
+            </p>
+          </div>
+        </div>
+
+        <!-- Outdoor Design -->
+        <div class="flex items-start space-x-4">
+          <!-- Icon -->
+          <div class="w-16 h-16 flex-shrink-0">
+            <img
+              src="imgs/icon-3.png"
+              alt="Outdoor Design Icon"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <!-- Text Content -->
+          <div class="flex-1">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Outdoor Design</h3>
+            <p class="text-gray-600 leading-relaxed">
+              Celebrate the changing seasons with our seasonal outdoor decor
+              services
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us / Dream Design Section -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Left Side - Image with animation -->
+        <!-- Order is now first on all screens -->
+        <div class="order-1 group flex justify-center lg:justify-start">
+          <img
+            src="imgs/Decor-3.png"
+            alt="Modern living room interior design"
+            class="object-cover shadow-lg rounded-md transition-transform duration-300 group-hover:scale-105 w-full max-w-xs sm:max-w-sm lg:max-w-full"
+          />
+        </div>
+
+        <!-- Right Side - Text Content -->
+        <!-- Order is now second on all screens -->
+        <div class="order-2 space-y-12">
+          <h2
+            class="text-4xl lg:text-5xl font-bold text-gray-800 leading-tight"
+          >
+            Designing Your Dream With Brilliance
+          </h2>
+
+          <p class="text-lg text-gray-600 leading-relaxed">
+            Elevate your spaces with bespoke interior designs that reflect your
+            unique style and aspirations, crafted with precision and brilliance
+            for an unforgettable living experience.
+          </p>
+
+          <!-- Accordion Sections -->
+          <div class="space-y-4">
+            <!-- Living Room Design -->
+            <div class="border-b border-gray-200 pb-4">
+              <button
+                class="flex items-center justify-between w-full text-left group"
+              >
+                <h3
+                  class="text-lg font-semibold text-gray-800 group-hover:text-gray-600 transition-colors"
+                >
+                  Living Room Interior Design
+                </h3>
+                <div class="w-6 h-6 flex items-center justify-center">
+                  <svg
+                    class="w-4 h-4 text-gray-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+            </div>
+
+            <!-- Commercial Office Design -->
+            <div class="border-b border-gray-200 pb-4">
+              <button
+                class="flex items-center justify-between w-full text-left group"
+              >
+                <h3
+                  class="text-lg font-semibold text-gray-800 group-hover:text-gray-600 transition-colors"
+                >
+                  Commercial Office Room Interior Design
+                </h3>
+                <div class="w-6 h-6 flex items-center justify-center">
+                  <svg
+                    class="w-4 h-4 text-gray-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Learn More Button -->
+          <button
+            class="bg-gray-800 text-white px-8 py-3 rounded-lg hover:bg-gray-700 transition-colors"
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Steps Process Section -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Image - Appears first on small screens, second on large screens -->
+        <div class="order-1 lg:order-2 group">
+          <img
+            src="imgs/Decor-4.jpg"
+            alt="Modern living room interior design process"
+            class="w-full h-auto object-cover rounded-lg shadow-lg transition-transform duration-300 group-hover:scale-105"
+          />
+        </div>
+
+        <!-- Text Content - Appears second on small screens, first on large screens -->
+        <div class="order-2 lg:order-1 space-y-12">
+          <h2
+            class="text-4xl lg:text-5xl font-bold text-gray-800 leading-tight"
+          >
+            Designing Your Dream in Three Simple Steps
+          </h2>
+
+          <!-- Steps -->
+          <div class="space-y-8">
+            <!-- Step 1: Start Project -->
+            <div class="flex items-start space-x-6">
+              <div class="relative">
+                <div
+                  class="w-12 h-12 bg-black rounded-full flex items-center justify-center"
+                >
+                  <i class="fas fa-rocket text-white text-lg"></i>
+                </div>
+                <!-- Connecting line -->
+                <div
+                  class="absolute top-12 left-1/2 transform -translate-x-1/2 w-0.5 h-16 bg-gray-300"
+                ></div>
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold text-gray-800 mb-3">
+                  Start Project
+                </h3>
+                <p class="text-gray-600 leading-relaxed">
+                  Embark on your design adventure by initiating your project.
+                  Share your vision and set the stage for a bespoke design
+                  experience.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2: Craft -->
+            <div class="flex items-start space-x-6">
+              <div class="relative">
+                <div
+                  class="w-12 h-12 bg-black rounded-full flex items-center justify-center"
+                >
+                  <i class="fas fa-lightbulb text-white text-lg"></i>
+                </div>
+                <!-- Connecting line -->
+                <div
+                  class="absolute top-12 left-1/2 transform -translate-x-1/2 w-0.5 h-16 bg-gray-300"
+                ></div>
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Craft</h3>
+                <p class="text-gray-600 leading-relaxed">
+                  Collaborate closely to achieve design excellence refining your
+                  vision and crafting brilliance into every aspect of your
+                  space.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3: Execute -->
+            <div class="flex items-start space-x-6">
+              <div
+                class="w-12 h-12 bg-black rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-check text-white text-lg"></i>
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Execute</h3>
+                <p class="text-gray-600 leading-relaxed">
+                  Witness your vision becoming a reality as we execute the
+                  design plan with precision. Celebrate the joy of your newly
+                  transformed space.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex mb-4 relative">
+          <div class="relative">
+            <img
+              src="imgs/Mask group.png"
+              alt="Interior design showcase"
+              class="hidden lg:block shadow-lg w-full max-h-[600px] object-cover"
+            />
+          </div>
+          <div>
+            <h2 class="text-3xl lg:text-4xl font-bold text-black ml-20 mb-10">
+              What Our Customers<br />
+              Say About Us
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <div
+                class="bg-black text-white p-8 h-[450px] w-full max-w-sm static lg:absolute lg:left-60 lg:top-48 mx-auto"
+              >
+                <div class="text-4xl mb-4">
+                  <i class="fa-solid fa-quote-right"></i>
+                </div>
+                <p class="mb-6 text-xl leading-relaxed">
+                  Working with your design team was an absolute pleasure. The
+                  attention to detail and creativity exceeded my expectations.
+                  Thank you for making my home beautiful!
+                </p>
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full">
+                    <img
+                      src="imgs/Person-1.png"
+                      class="rounded-full w-10 h-10"
+                    />
+                  </div>
+                  <div>
+                    <div class="font-semibold">Sophie Carter</div>
+                    <div class="text-gray-400 text-sm">New York, USA</div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="bg-black text-white p-8 h-[450px] w-full max-w-sm static lg:absolute lg:right-44 lg:top-48 mx-auto"
+              >
+                <div class="text-4xl mb-4">
+                  <i class="fa-solid fa-quote-right"></i>
+                </div>
+                <p class="mb-6 text-xl leading-relaxed">
+                  Exceptional service! From the initial consultation to the
+                  final reveal, your team demonstrated professionalism and a
+                  keen eye for design. Highly recommend!
+                </p>
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full">
+                    <img
+                      src="imgs/Person-2.jpg"
+                      class="rounded-full w-10 h-10"
+                    />
+                  </div>
+                  <div>
+                    <div class="font-semibold">James Bennett</div>
+                    <div class="text-gray-400 text-sm">Toronto, Canada</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hidden lg:flex space-x-2">
+          <button
+            class="w-10 h-10 bg-gray-200 flex items-center justify-center hover:bg-gray-300"
+          >
+            <i class="fas fa-arrow-left text-black"></i>
+          </button>
+          <button
+            class="w-10 h-10 bg-gray-200 flex items-center justify-center hover:bg-gray-300"
+          >
+            <i class="fas fa-arrow-right text-black"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="bg-gray-50 py-16 relative" id="contact">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl lg:text-4xl font-bold text-black mb-12">
+          Subscribe to Our Newsletter<br />
+          for Design Insights
+        </h2>
+        <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+          Be the first to discover trends, inspirations, and special offers as
+          we bring the world of design directly to your inbox.
+        </p>
+
+        <!-- The subscription form. Positioned absolutely on large screens, but relative and centered on smaller ones. -->
+        <div
+          class="flex flex-col sm:flex-row w-full max-w-2xl mx-auto shadow-xl z-10 sm:relative lg:absolute -bottom-6 lg:left-1/2 lg:transform lg:-translate-x-1/2"
+        >
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            class="flex-1 px-4 py-3 border border-gray-300 rounded-t-lg sm:rounded-l-lg sm:rounded-t-none focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          <button
+            class="bg-black text-white px-6 py-3 hover:bg-gray-800 transition duration-300 rounded-b-lg sm:rounded-r-lg sm:rounded-b-none mt-2 sm:mt-0"
+          >
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Company Info and Social Links -->
+          <div
+            class="flex flex-col items-center md:items-start text-center md:text-left"
+          >
+            <img src="imgs/Logo (1).png" class="invert mb-6 w-32" alt="Logo" />
+            <p class="text-gray-400 mb-6 text-center md:text-left">
+              VivaDecor your premier <br />
+              destination for luxury and <br />
+              modern interior design
+            </p>
+            <div class="flex space-x-4">
+              <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Our Services -->
+          <div class="text-center md:text-left">
+            <h4 class="font-semibold mb-6">Our Services</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li><a href="#" class="hover:text-white">Interior Design</a></li>
+              <li><a href="#" class="hover:text-white">Outdoor Design</a></li>
+              <li><a href="#" class="hover:text-white">Lighting Design</a></li>
+              <li><a href="#" class="hover:text-white">Office Design</a></li>
+            </ul>
+          </div>
+
+          <!-- Other Links -->
+          <div class="text-center md:text-left">
+            <h4 class="font-semibold mb-6">Company</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li><a href="#" class="hover:text-white">Reviews</a></li>
+              <li><a href="#" class="hover:text-white">Careers</a></li>
+              <li><a href="#" class="hover:text-white">Pricing</a></li>
+              <li><a href="#" class="hover:text-white">Press Releases</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="text-center md:text-left">
+            <h4 class="font-semibold mb-6">Contact Us</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li>
+                <a href="mailto:info@vivadecor.com" class="hover:text-white"
+                  >info@vivadecor.com</a
+                >
+              </li>
+              <li>
+                <p>Design Avenue Cityville, CA 90210 United States</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const openMenuBtn = document.getElementById("open-menu-btn");
+      const closeMenuBtn = document.getElementById("close-menu-btn");
+      const sideMenu = document.getElementById("side-menu");
+
+      openMenuBtn.addEventListener("click", () => {
+        sideMenu.classList.remove("translate-x-full");
+      });
+
+      closeMenuBtn.addEventListener("click", () => {
+        sideMenu.classList.add("translate-x-full");
+      });
+    </script>
+  </body>
+</html>
